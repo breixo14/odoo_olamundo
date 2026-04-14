@@ -1,0 +1,14 @@
+
+<odoo>
+    <data>
+        <record model="ir.actions.act_window" id="odoo_olamundo_action">
+            <field name="name">A acción con ola mundo</field>
+            <field name="res_model">odoo_olamundo.olamundo</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem name="Menú Nivel 0. Breixo" id="odoo_olamundo_menu_root"/>
+        <menuitem name="Menú Nivel 1. Breixo" id="odoo_olamundo_menu_1" parent="odoo_olamundo_menu_root"/>
+        <menuitem name="Ola Mundo" id="odoo_olamundo_menu_list" parent="odoo_olamundo_menu_1" action="odoo_olamundo_action"/>
+    </data>
+</odoo>
